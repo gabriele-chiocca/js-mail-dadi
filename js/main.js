@@ -22,7 +22,6 @@ torniamo a scrivere in italiano,
 proviamo ad immaginare le operazioni che vogliamo far svolgere al nostro programma così come lo faremmo "a mano",
 */
 
-/*Mail
 const emailParty = [
   'gabriele@ciao.it',
   'giovanni@ciao.it',
@@ -46,7 +45,7 @@ for (i = 0; i < emailParty.length; i++) {
 
 if (!foundUser) {
   console.log('Utente non trovato');
-} */
+}
 
 /*Gioco dei dadi,
 Generare un numero random da 1 a 6, sia per il giocatore sia per il computer.
