@@ -13,9 +13,6 @@ Se dobbiamo confrontare qualcosa che "cosa" ci serve?
 Nota: 
 Non è necessario provvedere alla validazione delle email
 
-Gioco dei dadi,
-Generare un numero random da 1 a 6, sia per il giocatore sia per il computer.
-Stabilire il vincitore, in base a chi fa il punteggio più alto.
 
 Consigli del giorno:,
 scriviamo sempre prima dei commenti in italiano per capire cosa vogliamo fare,
@@ -25,6 +22,7 @@ torniamo a scrivere in italiano,
 proviamo ad immaginare le operazioni che vogliamo far svolgere al nostro programma così come lo faremmo "a mano",
 */
 
+/*Mail
 const emailParty = [
   'gabriele@ciao.it',
   'giovanni@ciao.it',
@@ -48,4 +46,24 @@ for (i = 0; i < emailParty.length; i++) {
 
 if (!foundUser) {
   console.log('Utente non trovato');
+} */
+
+/*Gioco dei dadi,
+Generare un numero random da 1 a 6, sia per il giocatore sia per il computer.
+Stabilire il vincitore, in base a chi fa il punteggio più alto. */
+
+//Dadi
+
+const numUser = ((Math.random() * 1000) % 6).toFixed(0);
+console.log(numUser);
+
+const numPc = ((Math.random() * 1000) % 6).toFixed(0);
+console.log(numPc);
+
+if (numUser > numPc) {
+  console.log("L'utente ha vinto");
+} else if (numPc > numUser) {
+  console.log('Il Pc ha vinto');
+} else {
+  console.log('Pareggio, il numero è uguale');
 }
